@@ -16,7 +16,15 @@ Final-year Computer Science undergraduate bridging **Cloud Infrastructure, Quali
 * **Domains:** Cloud Architecture • DevOps • Infrastructure Reliability <br>
 * **Overview:** Automated Multi-AZ AWS environment using Infrastructure as Code, featuring VPC networking, EC2 Auto Scaling, Application Load Balancing, RDS MySQL, CloudWatch monitoring, and automated stack rollback.
 
-#### 2. [SupplyGuard - Raw Material & Supplier Disruption Decision Analytics](https://github.com/Sashmitha2/SupplyGuard)
+#### 2. [Python Docker & GitHub Actions CI/CD](https://github.com/Sashmitha2/Python-Docker-CI-CD)
+   - **Domains:** Containerization • CI/CD Automation • DevOps Workflows
+   - **Overview:** Containerized a Python 3.12 application with Docker, practiced container lifecycle management and build troubleshooting, and configured GitHub Actions workflows triggered on pushes and pull requests targeting `main`.
+
+#### 3. [AWS Healthcare Cloud Security & Hybrid Architecture](https://github.com/Sashmitha2/AWS-Healthcare-Cloud-Security-&-Hybrid-Architecture)
+   - **Domains:** Cloud Architecture • Disaster Recovery • Cloud Security & Networking
+   - **Overview:** Multi-region healthcare architecture with Mumbai (primary) and UAE (warm-standby DR) using ECS Fargate and Aurora MySQL, paired with IAM, KMS, AWS WAF, CloudTrail, CloudWatch, Security Hub, and hybrid connectivity via Direct Connect, Transit Gateway, and redundant VPNs.
+
+#### 4. [SupplyGuard - Raw Material & Supplier Disruption Decision Analytics](https://github.com/Sashmitha2/SupplyGuard)
 * **Domains:** Business Analysis • Data Modeling • Full-Stack Engineering
 * **Overview:** Decision-support platform built with React, Node.js, Express, and MongoDB that translates raw material and inventory risks into rule-based scoring and interactive analytical dashboards.
 
