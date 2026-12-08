@@ -20,7 +20,7 @@ Final-year Computer Science undergraduate bridging **Cloud Infrastructure, Quali
    - **Domains:** Containerization • CI/CD Automation • DevOps Workflows
    - **Overview:** Containerized a Python 3.12 application with Docker, practiced container lifecycle management and build troubleshooting, and configured GitHub Actions workflows triggered on pushes and pull requests targeting `main`.
 
-#### 3. [AWS Healthcare Cloud Security & Hybrid Architecture](https://github.com/Sashmitha2/AWS-Healthcare-Cloud-Security-&-Hybrid-Architecture)
+#### 3. [AWS Healthcare Cloud Security & Hybrid Architecture](https://github.com/Sashmitha2/AWS-Healthcare-Cloud-Security-Hybrid-Architecture)
    - **Domains:** Cloud Architecture • Disaster Recovery • Cloud Security & Networking
    - **Overview:** Multi-region healthcare architecture with Mumbai (primary) and UAE (warm-standby DR) using ECS Fargate and Aurora MySQL, paired with IAM, KMS, AWS WAF, CloudTrail, CloudWatch, Security Hub, and hybrid connectivity via Direct Connect, Transit Gateway, and redundant VPNs.
 
