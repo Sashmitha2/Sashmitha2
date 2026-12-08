@@ -28,12 +28,12 @@ Final-year Computer Science undergraduate bridging **Cloud Infrastructure, Quali
 * **Domains:** Business Analysis • Data Modeling • Full-Stack Engineering
 * **Overview:** Decision-support platform built with React, Node.js, Express, and MongoDB that translates raw material and inventory risks into rule-based scoring and interactive analytical dashboards.
 
-#### 3. [Paws & Perch — Cloud-Deployed E-Commerce Platform](https://github.com/Sashmitha2/Paws_And_Perch)
+#### 5. [Paws & Perch — Cloud-Deployed E-Commerce Platform](https://github.com/Sashmitha2/Paws_And_Perch)
 
 * **Domains:** Cloud Deployment • Quality Validation • System Workflows
 * **Overview:** Full-stack Laravel and MySQL application deployed on AWS EC2, covering user authentication, cart/order workflows, and structured end-to-end functional testing across customer and admin roles.
 
-#### 4. [Automated CI/CD & Quality Gates (`Blog_App`)](https://github.com/Sashmitha2/Blog_App)
+#### 6. [Automated CI/CD & Quality Gates (`Blog_App`)](https://github.com/Sashmitha2/Blog_App)
 * **Domains:** CI/CD Automation • Release Quality • DevOps
 * **Overview:** Automated GitHub Actions workflow enforcing environment setup, dependency checks, and automated test execution on every pull request and commit.
 
